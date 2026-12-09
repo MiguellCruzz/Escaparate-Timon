@@ -51,7 +51,7 @@ Llevaba clientes, cobros, tareas y anuncios en cinco sitios distintos: hojas de 
 <p align="center">
   <img src="assets/recorrido.gif" alt="Recorrido por Timón" width="92%">
   <br>
-  <sub>Recorrido de medio minuto. <a href="assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
+  <sub>Recorrido de medio minuto. <a href="https://miguellcruzz.github.io/Escaparate-Timon/assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
 </p>
 
 > [!NOTE]
